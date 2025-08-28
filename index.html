@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BootStrap MainProject</title>
+    <!-- remixicon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <!-- maincss -->
+    <link rel="stylesheet" href="css/style.css" type="text/css">
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
+    <!-- bootstrap js -->
+    <script src="js/bootstrap.bundle.min.js" type="text/javascript" defer></script>
+    
+    <script src="js/jquery.min.js" type="text/javascript" defer></script>
+    <!-- js -->
+    <script src="js/script.js" type="text/javascript" defer></script>
+</head>
+
+<body>
+     <!-- Partical in code pen -->
+    <div id="rain-container"></div>
+     <div id="cursor"></div>
+     
+           <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+  <div class="container">
+    
+    <!-- Logo -->
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="images/logo11.png" alt="logo" width="35" height="35" class="me-2">
+      <span class="fw-bold">Bites</span>
+    </a>
+
+    <!-- Mobile Toggler -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar Links -->
+    <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+      <ul class="navbar-nav mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Contacts</a></li>
+      </ul>
+    </div>
+
+    <!-- Right Section: Cart + Button -->
+    <div class="d-flex align-items-center gap-2">
+      <i class="ri-shopping-cart-fill text-warning fs-4"></i>
+      <a href="#" class="btn reserve-btn bg-warning fw-bold">Reserve Table</a>
+    </div>
+
+  </div>
+</nav>
+
+
+     
+    <!-- Menu Section -->
+    <div class="container my-5 shadow-sm p-4 rounded ">
+        <h2 class="text-center mb-4 fw-bold">Our Regular Menu Pack</h2>
+
+       
+        <ul class="nav nav-pills justify-content-center mb-4" id="menuTabs" role="tablist">
+            <li class="nav-item">
+                <button class="nav-link active" id="special-tab" data-bs-toggle="pill" data-bs-target="#special"
+                    type="button" role="tab">Special Foods</button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" id="mexican-tab" data-bs-toggle="pill" data-bs-target="#mexican" type="button"
+                    role="tab">Mexican</button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" id="italian-tab" data-bs-toggle="pill" data-bs-target="#italian" type="button"
+                    role="tab">Italian</button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" id="japanese-tab" data-bs-toggle="pill" data-bs-target="#japanese"
+                    type="button" role="tab">Japanese</button>
+            </li>
+            <li class="nav-item">
+                <button class="nav-link" id="drinks-tab" data-bs-toggle="pill" data-bs-target="#drinks" type="button"
+                    role="tab">Drinks</button>
+            </li>
+        </ul>
+
+        <div class="tab-content" id="menuTabsContent">
+
+            <!-- Special Foods -->
+            <div class="tab-pane fade show active" id="special" role="tabpanel">
+                <div class="row g-4">
+                    <!-- 5 Items -->
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100">
+                            <img src="images/pasta.jpeg" class="card-img-top mx-auto mt-3"
+                               alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">Pasta</h5>
+                                <p class="card-text small">Delicious pasta with fresh sauce.</p>
+                                <div class="fw-bold mb-2">$35.00</div>
+                                <button class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100">
+                            <img src="images/frech.jpeg" class="card-img-top mx-auto mt-3"
+                                 alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">French Fries</h5>
+                                <p class="card-text small">Crispy golden fries with ketchup.</p>
+                                <div class="fw-bold mb-2">$55.00</div>
+                                <button class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100">
+                            <img src="images/shawara.jpeg" class="card-img-top mx-auto mt-3"
+                                 alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">Chicken Shawarma</h5>
+                                <p class="card-text small">Juicy wrap with chicken & veggies.</p>
+                                <div class="fw-bold mb-2">$35.00</div>
+                                <button class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100">
+                            <img src="images/fish.jpeg" class="card-img-top mx-auto mt-3"
+                               alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">Fish Curry</h5>
+                                <p class="card-text small">Spicy fish curry with herbs.</p>
+                                <div class="fw-bold mb-2">$35.00</div>
+                                <button class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100">
+                            <img src="images/burger.jpeg" class="card-img-top mx-auto mt-3"
+                                alt="">
+                            <div class="card-body">
+                                <h5 class="card-title">Burger</h5>
+                                <p class="card-text small">Cheesy burger with fresh veggies.</p>
+                                <div class="fw-bold mb-2">$45.00</div>
+                                <button class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mexican -->
+            <div class="tab-pane fade" id="mexican" role="tabpanel">
+                <div class="row g-4">
+                    <!-- 5 Items -->
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100"><img
+                                src="images/tacos.jpeg" class="card-img-top mx-auto mt-3"
+                                >
+                            <div class="card-body">
+                                <h5>Tacos</h5>
+                                <p class="small">Mexican tacos with salsa.</p>
+                                <div class="fw-bold mb-2">$40.00</div><button
+                                    class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100"><img
+                                src="images/burrito.jpeg" class="card-img-top mx-auto mt-3"
+                                >
+                            <div class="card-body">
+                                <h5>Burrito</h5>
+                                <p class="small">Loaded burrito with beans.</p>
+                                <div class="fw-bold mb-2">$50.00</div><button
+                                    class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100"><img
+                                src="images/Quesadilla.jpeg" class="card-img-top mx-auto mt-3"
+                             >
+                            <div class="card-body">
+                                <h5>Quesadilla</h5>
+                                <p class="small">Cheesy quesadilla delight.</p>
+                                <div class="fw-bold mb-2">$45.00</div><button
+                                    class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100"><img
+                                src="images/Nachos.jpeg" class="card-img-top mx-auto mt-3"
+                                >
+                            <div class="card-body">
+                                <h5>Nachos</h5>
+                                <p class="small">Crunchy nachos with cheese.</p>
+                                <div class="fw-bold mb-2">$30.00</div><button
+                                    class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100"><img
+                                src="images/Enchiladas.jpg" class="card-img-top mx-auto mt-3"
+                              >
+                            <div class="card-body">
+                                <h5>Enchiladas</h5>
+                                <p class="small">Spicy enchiladas special.</p>
+                                <div class="fw-bold mb-2">$55.00</div><button
+                                    class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Italian -->
+            <div class="tab-pane fade" id="italian" role="tabpanel">
+                <div class="row g-4">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100"><img
+                                src="images/pizza.jpeg" class="card-img-top mx-auto mt-3">
+                            <div class="card-body">
+                                <h5>Pizza</h5>
+                                <p class="small">Classic cheese pizza.</p>
+                                <div class="fw-bold mb-2">$60.00</div><button
+                                    class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100"><img
+                                src="images/Lasagna.jpeg" class="card-img-top mx-auto mt-3">
+                            <div class="card-body">
+                                <h5>Lasagna</h5>
+                                <p class="small">Baked layers of pasta.</p>
+                                <div class="fw-bold mb-2">$70.00</div><button
+                                    class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100"><img
+                                src="images/Risotto.jpeg" class="card-img-top mx-auto mt-3">
+                            <div class="card-body">
+                                <h5>Risotto</h5>
+                                <p class="small">Creamy Italian rice dish.</p>
+                                <div class="fw-bold mb-2">$55.00</div><button
+                                    class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100"><img
+                                src="images/Bruschetta.jpeg" class="card-img-top mx-auto mt-3">
+                            <div class="card-body">
+                                <h5>Bruschetta</h5>
+                                <p class="small">Toasted bread with tomatoes.</p>
+                                <div class="fw-bold mb-2">$30.00</div><button
+                                    class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100"><img
+                                src="images/Spaghetti.jpeg" class="card-img-top mx-auto mt-3">
+                            <div class="card-body">
+                                <h5>Spaghetti</h5>
+                                <p class="small">Classic spaghetti with sauce.</p>
+                                <div class="fw-bold mb-2">$45.00</div><button
+                                    class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Japanese -->
+            <div class="tab-pane fade" id="japanese" role="tabpanel">
+                <div class="row g-4">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100"><img
+                                src="images/Sushi.jpeg" class="card-img-top mx-auto mt-3">
+                            <div class="card-body">
+                                <h5>Sushi</h5>
+                                <p class="small">Fresh sushi rolls.</p>
+                                <div class="fw-bold mb-2">$70.00</div><button
+                                    class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100"><img
+                                src="images/Ramen.jpeg" class="card-img-top mx-auto mt-3">
+                            <div class="card-body">
+                                <h5>Ramen</h5>
+                                <p class="small">Hot ramen noodles.</p>
+                                <div class="fw-bold mb-2">$40.00</div><button
+                                    class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100"><img
+                                src="images/Tempura.jpeg" class="card-img-top mx-auto mt-3">
+                            <div class="card-body">
+                                <h5>Tempura</h5>
+                                <p class="small">Crispy tempura.</p>
+                                <div class="fw-bold mb-2">$50.00</div><button
+                                    class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100"><img
+                                src="images/Sashimi.jpeg" class="card-img-top mx-auto mt-3">
+                            <div class="card-body">
+                                <h5>Sashimi</h5>
+                                <p class="small">Thinly sliced fish.</p>
+                                <div class="fw-bold mb-2">$65.00</div><button
+                                    class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100"><img
+                                src="images/Miso Soup.jpeg" class="card-img-top mx-auto mt-3">
+                            <div class="card-body">
+                                <h5>Miso Soup</h5>
+                                <p class="small">Traditional miso soup.</p>
+                                <div class="fw-bold mb-2">$25.00</div><button
+                                    class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drinks -->
+            <div class="tab-pane fade" id="drinks" role="tabpanel">
+                <div class="row g-4">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100"><img
+                                src="images/Coffee.jpeg" class="card-img-top mx-auto mt-3">
+                            <div class="card-body">
+                                <h5>Coffee</h5>
+                                <p class="small">Hot brewed coffee.</p>
+                                <div class="fw-bold mb-2">$15.00</div><button
+                                    class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100"><img
+                                src="images/Tea.jpeg" class="card-img-top mx-auto mt-3">
+                            <div class="card-body">
+                                <h5>Tea</h5>
+                                <p class="small">Refreshing tea.</p>
+                                <div class="fw-bold mb-2">$12.00</div><button
+                                    class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100"><img
+                                src="images/Smoothie.jpeg" class="card-img-top mx-auto mt-3">
+                            <div class="card-body">
+                                <h5>Smoothie</h5>
+                                <p class="small">Fruit smoothies.</p>
+                                <div class="fw-bold mb-2">$20.00</div><button
+                                    class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100"><img
+                                src="images/Juice.jpeg" class="card-img-top mx-auto mt-3">
+                            <div class="card-body">
+                                <h5>Juice</h5>
+                                <p class="small">Fresh fruit juice.</p>
+                                <div class="fw-bold mb-2">$18.00</div><button
+                                    class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card text-center shadow-sm border-0 h-100"><img
+                                src="images/Milkshake.jpeg" class="card-img-top mx-auto mt-3">
+                            <div class="card-body">
+                                <h5>Milkshake</h5>
+                                <p class="small">Creamy milkshake.</p>
+                                <div class="fw-bold mb-2">$22.00</div><button
+                                    class="btn btn-outline-warning btn-sm rounded-pill">Add To Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- footer -->
+     <footer class="bg-light py-5">
+  <div class="container">
+    <div class="row">
+      
+      <div class="col-md-3 mb-4">
+        <h6 class="fw-bold">Subscribe Our Newsletter</h6>
+        <div class="input-group my-3">
+          <input type="email" class="form-control" placeholder="Enter Your Email">
+          <button class="btn btn-warning" type="button">→</button>
+        </div>
+        <div class="d-flex gap-2" id="socialIcons">
+          <a href="#" class="text-dark text-decoration-none ms-4"><i class="ri-facebook-circle-fill"></i></a>
+          <a href="#" class="text-dark text-decoration-none ms-4"><i class="ri-twitter-fill"></i></a>
+          <a href="#" class="text-dark text-decoration-none ms-4"><i class="ri-instagram-fill"></i></a>
+          <a href="#" class="text-dark text-decoration-none ms-4"><i class="ri-youtube-fill"></i></a>
+        </div>
+      </div>
+
+     
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Service</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-dark text-decoration-none">Online Order</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Pre-Reservation</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">24/7 Services</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Foodie Place</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Super Chefs</a></li>
+        </ul>
+      </div>
+
+    
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Quick Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-dark text-decoration-none">Menu</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Reviews</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Blogs</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Reserve Table</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Order Foods</a></li>
+        </ul>
+      </div>
+
+      
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">About</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-dark text-decoration-none">Our Story</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Benifits</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Career</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Our Chefs</a></li>
+        </ul>
+      </div>
+
+      
+      <div class="col-md-2 mb-4">
+        <h6 class="fw-bold">Help</h6>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-dark text-decoration-none">Contact</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Support</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+</body>
+
+</html>

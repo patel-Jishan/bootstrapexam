@@ -1,0 +1,81 @@
+/* pointer */
+
+
+/* nav bar */
+ .navbar-brand img {
+            width: 35px; 
+            height: 35px; 
+            margin-right: 8px;
+        }
+        .reserve-btn {
+            background-color: #f7b500; 
+            border-radius: 50px;
+            padding: 8px 18px;
+            font-weight: 500;
+        }
+        .nav-link {
+            color: #000 !important;
+            margin: 0 8px;
+        }
+/* menu */
+.card-img-top {
+    width: 300px;          /* Same width */
+    height: 300px;         /* Same height */
+    object-fit: cover;     /* Crop/cover image properly */
+    margin: 0 auto;        /* Center horizontally */
+    display: block;
+}
+#rain-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  margin: -10px 0 0;
+}
+
+.raindrop {
+
+   position: absolute;
+  width: 2px;
+  height: 10px;
+  background: rgba(6, 127, 171, 0.6);
+  animation: fall linear infinite;
+  transition: 0.50s;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(100vh);
+  }
+}
+
+#cursor {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: rgba(255, 0, 0, 0.5);
+  pointer-events: none;
+  z-index: 1000;
+  transition: transform 0.1s ease-out;
+}
+    .about-title {
+      color: #007bff;
+      font-weight: bold;
+    }
+    .about-list li::before {
+      content: "✔ ";
+      color: green;
+      font-weight: bold;
+    }
+
+/* footer */
+#socialIcons i {
+    font-size: 1.5rem; /* Adjust size as needed */
+}
+#socialIcons a:hover {
+    background-color: #f7b500; 
+    border-radius: 70%;
+}
